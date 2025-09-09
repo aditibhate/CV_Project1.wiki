@@ -8,7 +8,7 @@ Crossing a busy street is something most people take for granted, but for blind 
 - [1. Introduction and Problem Statement Definition](#1-introduction-and-problem-statement-definition)
 - [2. Sensor Possibilities](#2-sensor-possibilities)
 - [3. Findings](#3-findings)
-- [4. Successes and Failures (Prior Work)](#4-successes-and-failures)
+- [4. Successes and Failures (Prior Work)](#4-successes-and-failures-prior-work)
 - [5. Challenges](#5-challenges)
 - [6. Future Directions and Conclusion](#6-future-directions-and-conclusion)
 - [7. References](#7-references)
