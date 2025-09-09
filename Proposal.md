@@ -89,7 +89,7 @@ Researchers use different sensors in assistive systems:
 
 - **Mascetti, S., Ahmetovic, D., Gerino, A., Bernareggi, C., Busso, M., & Rizzi, A. (2015).**  
   *Robust Traffic Lights Detection on Mobile Devices for Pedestrians with Visual Impairment.* Computer Vision and Image Understanding, vol. 148, pp. 123–135.  
-  (No explicit DOI found; this appears in 2016 edition and may not have a DOI publicly listed in search results.)
+  [https://doi.org/10.1016/j.cviu.2015.11.017](https://doi.org/10.1016/j.cviu.2015.11.017)
 
 - **Ren, G., Huang, Z., Lin, W., Huang, T., Wang, G., & Lee, J. H. (2025).**  
   *Enhancing Street-Crossing Safety for Visually Impaired Pedestrians with Haptic and Visual Feedback.* Applied Sciences, 15(7), Article 3942.  
