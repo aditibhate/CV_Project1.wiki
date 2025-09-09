@@ -6,9 +6,9 @@ Crossing a busy street is something most people take for granted, but for blind 
 
 ## Table Of Contents
 - [1. Introduction and Problem Statement Definition](#Introduction)
-- [2. Sensor Possibilities](#Sensor Possibilities)
+- [2. Sensor Possibilities](#SensorPossibilities)
 - [3. Findings](#Findings)
-- [4. Successes and Failures (Prior Work)](#Success and Failure)
+- [4. Successes and Failures (Prior Work)](#SuccessandFailure)
 - [5. Challenges](#Challenges)
-- [6. Future Directions and Conclusion](#Future Directions and Conclusion)
+- [6. Future Directions and Conclusion](#Future)
 - [7. References](#References)
