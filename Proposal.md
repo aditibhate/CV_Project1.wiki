@@ -8,7 +8,7 @@ Crossing a busy street is something most people take for granted, but for blind 
 - [1. Introduction and Problem Statement Definition](#1-introduction-and-problem-statement-definition)
 - [2. Sensor Possibilities](#2-sensor-possibilities)
 - [3. Findings](#3-findings)
-- [4. Successes and Failures (Prior Work)](#4-successes-and-failures-prior-work)
+- [4. Successes and Failures (Prior Work)](#4-successes-and-failures)
 - [5. Challenges](#5-challenges)
 - [6. Future Directions and Conclusion](#6-future-directions-and-conclusion)
 - [7. References](#7-references)
@@ -51,7 +51,7 @@ Researchers use different sensors in assistive systems:
   - Gap acceptance models: combine speed, distance, and road width to estimate if it’s safe to cross.
   - Some research predicts traffic flow patterns for safer recommendations.
 
-## 4. Successes and Failures
+## 4. Successes and Failures (Prior Work)
 - **Crosswatch:**
   - Success: showed phone cameras can detect zebra crossings.
   - Failure: struggled with faded paint, shadows, or blocked views.
@@ -64,14 +64,15 @@ Researchers use different sensors in assistive systems:
   - Success: vehicles classified accurately in test videos.
   - Failure: on phones, slower performance; monocular cameras cannot easily measure exact distance → “false safe” warnings.
 
-## 5. Challenges- 
+## 5. Challenges
 - **Real-time speed:** Must process images fast enough for a moving pedestrian.  
 - **Motion blur & alignment:** Handheld phones shake, reducing accuracy.  
 - **Lighting & environment:** Shadows, night, or bright glare cause failures.  
 - **Traffic flow complexity:** Predicting safe gaps with one camera is hard.  
 - **Feedback design:** Messages must be simple and not overwhelming.  
 
-## 6. Future Directions and Conclusion- **Research labs pushing this area:**
+## 6. Future Directions and Conclusion
+- **Research labs pushing this area:**
   - Carnegie Mellon University (CMU): AI for traffic prediction.
   - University of Milan (EveryWare Tech): Created TL-Recognizer.
   - Smith-Kettlewell Eye Research Institute: Created Crosswatch.
