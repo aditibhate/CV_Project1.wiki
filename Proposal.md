@@ -12,3 +12,5 @@ Crossing a busy street is something most people take for granted, but for blind 
 - [5. Challenges](#Challenges)
 - [6. Future Directions and Conclusion](#Future)
 - [7. References](#References)
+
+## 1. Introduction and Problem Statement Definition
