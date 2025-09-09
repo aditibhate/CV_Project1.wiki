@@ -1,8 +1,8 @@
-# Assistive Crosswalk Navigation and Traffic Flow Awareness System for Blind and Visually Impaired Pedestrians
+# Assistive Crosswalk Navigation for Blind Pedestrians
 
 ## Abstract
 
-Crossing a busy street is something most people take for granted, but for blind and visually impaired individuals it can be a dangerous and stressful task. Traditional tools like white canes and guide dogs are helpful, but they cannot tell a person where a crosswalk begins, whether the pedestrian light is green or red, or if cars are approaching. This tutorial looks at ways technology can fill this gap by using the camera on a phone to “see” the environment and provide simple, real-time guidance. Systems that detect crosswalk stripes, recognize pedestrian traffic lights, and even monitor vehicle movement to warn when it is unsafe to cross, were reviewed. The strengths, limitations, and potential improvements of current solutions are also reviewed. The goal is to explain how technology can assist blind pedestrians by providing clearer information, supporting independence, and making everyday travel safer.
+Crossing a busy street is something most people take for granted, but for blind and visually impaired individuals it can be a dangerous and stressful task. Traditional tools like white canes and guide dogs are helpful, but they cannot tell a person where a crosswalk begins or whether they are properly aligned while crossing. This tutorial looks at ways technology can fill this gap by using the camera on a phone to “see” the environment and provide simple, real-time guidance. Systems that detect crosswalk stripes and guide alignment were reviewed. The strengths, limitations, and potential improvements of current solutions are also discussed. The goal is to explain how technology can assist blind pedestrians by providing clearer information, supporting independence, and making everyday travel safer.
 
 ## Table Of Contents
 - [1. Introduction and Problem Statement Definition](#1-introduction-and-problem-statement-definition)
@@ -14,13 +14,13 @@ Crossing a busy street is something most people take for granted, but for blind 
 - [7. References](#7-references)
 
 ## 1. Introduction and Problem Statement Definition
-Crossing streets is an everyday activity, but for people who are blind or visually impaired it can be dangerous. White canes and guide dogs help with basic navigation, but they cannot tell someone where the crosswalk is, what the traffic light says, or if cars are coming. Technology has been developed to fill these gaps, and in this tutorial I will explain how different systems work to make crossing safer.
+Crossing streets is an everyday activity, but for people who are blind or visually impaired it can be dangerous. White canes and guide dogs help with basic navigation, but they cannot tell someone where the crosswalk is or help them stay aligned when crossing. Technology has been developed to fill these gaps, and in this tutorial I will explain how different systems work to make crossing safer.
 
 ## 2. Sensor Possibilities
-Researchers use different sensors in assistive systems:
+Researchers use different sensors in assistive crosswalk navigation systems:
 - **Mobile Cameras (Images & Video):**
   - Crosswatch used still images for zebra crosswalks.
-  - TL-Recognizer analyzed live video to identify pedestrian lights.
+  - Later systems analyzed live video to provide real-time detection.
 
 - **Inertial Sensors (Accelerometer & Gyroscope):**
   - Known as IMUs.
@@ -46,58 +46,48 @@ Researchers use different sensors in assistive systems:
 
 *Figure adapted from Ivanchenko et al. (2008).*
 
-- **Traffic Light Recognition:**
-  - TL-Recognizer: fixed camera exposure + template matching + color segmentation.
-  - Newer work: CNNs (e.g., YOLO, MobileNet) → more robust.
-
-- **Traffic Detection & Flow Awareness:**
-  - Vehicle detection with deep learning (YOLO, SSD, Faster R-CNN).
-  - Bounding box growth: measures if a vehicle is approaching.
-  - Gap acceptance models: combine speed, distance, and road width to estimate if it’s safe to cross.
-  - Some research predicts traffic flow patterns for safer recommendations.
+- **Alignment Guidance:**
+  - Users can pan the phone left and right.
+  - Audio tones or vibrations help indicate direction and alignment with the crosswalk.
+  - Wearable prototypes also demonstrated how continuous feedback could keep a pedestrian centered on the crossing.
 
 ## 4. Successes and Failures (Prior Work)
 - **Crosswatch:**
   - Success: showed phone cameras can detect zebra crossings.
   - Failure: struggled with faded paint, shadows, or blocked views.
 
-- **TL-Recognizer:**
-  - Success: accurate in both day and night.
-  - Failure: required correct camera aim; cluttered backgrounds confused it.
-
-- **Traffic Detection:**
-  - Success: vehicles classified accurately in test videos.
-  - Failure: on phones, slower performance; monocular cameras cannot easily measure exact distance → “false safe” warnings.
+- **Wearable Crosswalk Systems:**
+  - Success: Gave real-time guidance and improved alignment.
+  - Failure: Sometimes bulky and required specialized hardware.
 
 ## 5. Challenges
-- **Real-time speed:** Must process images fast enough for a moving pedestrian.  
+- **Real-time speed:** Systems must process images quickly enough for pedestrians walking at normal pace.
 - **Motion blur & alignment:** Handheld phones shake, reducing accuracy.  
 - **Lighting & environment:** Shadows, night, or bright glare cause failures.  
-- **Traffic flow complexity:** Predicting safe gaps with one camera is hard.  
 - **Feedback design:** Messages must be simple and not overwhelming.  
 
 ## 6. Future Directions and Conclusion
 - **Research labs pushing this area:**
-  - Carnegie Mellon University (CMU): AI for traffic prediction.
-  - University of Milan (EveryWare Tech): Created TL-Recognizer.
+  - Carnegie Mellon University (CMU): Investigating AI-based navigation aids.
   - Smith-Kettlewell Eye Research Institute: Created Crosswatch.
   - University of Michigan (BioElectronic Vision Lab): Wearable guidance systems.
 
 - **Future improvements:**
-  - Use lightweight AI models on phones (fast + accurate).
-  - Improve gap modeling for real-world traffic.
-  - Combine multiple feedback methods (audio + haptics) for clear guidance.
-  - Goal: a portable system giving blind pedestrians the same real-time awareness that sighted people naturally have.
+  - Using lightweight AI models on smartphones for faster and more accurate detection.
+  - Providing clearer multimodal feedback (audio + haptic).
+  - Developing wearable or hands-free designs for practical everyday use.
+
+- **Conclusion:** Detecting crosswalks and guiding alignment can significantly improve the safety and independence of blind pedestrians. With existing smartphone sensors and simple computer vision techniques, portable systems can provide real-time assistance that enhances everyday mobility.
 
 ## 7. References
 - **Ivanchenko, V., Coughlan, J., & Shen, H. (2008).**  
   *Crosswatch: A Camera Phone System for Orienting Visually Impaired Pedestrians at Traffic Intersections.* Computers Helping People with Special Needs (Lecture Notes in Computer Science, vol. 5105), pp. 1122–1128.  
   [https://doi.org/10.1007/978-3-540-70540-6_168](https://doi.org/10.1007/978-3-540-70540-6_168)
 
-- **Mascetti, S., Ahmetovic, D., Gerino, A., Bernareggi, C., Busso, M., & Rizzi, A. (2015).**  
-  *Robust Traffic Lights Detection on Mobile Devices for Pedestrians with Visual Impairment.* Computer Vision and Image Understanding, vol. 148, pp. 123–135.  
-  [https://doi.org/10.1016/j.cviu.2015.11.017](https://doi.org/10.1016/j.cviu.2015.11.017)
+- **Son, H., & Weiland, J. (2022).**  
+  *Wearable System to Guide Crosswalk Navigation for People with Visual Impairment.* Frontiers in Electronics, 2, 790081.  
+  [https://doi.org/10.3389/felec.2021.790081](https://doi.org/10.3389/felec.2021.790081)
 
-- **Ren, G., Huang, Z., Lin, W., Huang, T., Wang, G., & Lee, J. H. (2025).**  
-  *Enhancing Street-Crossing Safety for Visually Impaired Pedestrians with Haptic and Visual Feedback.* Applied Sciences, 15(7), Article 3942.  
-  [https://doi.org/10.3390/app15073942](https://doi.org/10.3390/app15073942)
+- **Yoshikawa, T., & Premachandra, C. (2023).**  
+  *Pedestrian Crossing Sensing Based on Hough Space Analysis to Support Visually Impaired Pedestrians.* Sensors, 23(13), 5928.  
+  [https://doi.org/10.3390/s23135928](https://doi.org/10.3390/s23135928)
