@@ -43,6 +43,8 @@ Researchers use different sensors in assistive crosswalk navigation systems:
 
 <img width="600" height="305" alt="Picture1" src="https://github.com/user-attachments/assets/0297ac49-e7a0-45c9-8786-aea65080af0e" />
 <img width="600" height="305" alt="Picture2" src="https://github.com/user-attachments/assets/49f89808-4bc0-450d-be13-473d6ac825bb" />
+<img width="824" height="430" alt="Screenshot 2025-09-09 at 3 19 14 PM" src="https://github.com/user-attachments/assets/0ae21bd4-a974-4604-8d3c-64dd5c86a9c3" />
+<img width="757" height="452" alt="Screenshot 2025-09-09 at 3 19 25 PM" src="https://github.com/user-attachments/assets/4ecd9c9e-b405-4d9c-827e-6e296ef8d635" />
 
 *Figure adapted from Ivanchenko et al. (2008).*
 
