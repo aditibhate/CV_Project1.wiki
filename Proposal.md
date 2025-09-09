@@ -51,7 +51,7 @@ Researchers use different sensors in assistive systems:
   - Gap acceptance models: combine speed, distance, and road width to estimate if it’s safe to cross.
   - Some research predicts traffic flow patterns for safer recommendations.
 
-## 4. Successes and Failures (Prior Work)
+## 4. Successes and Failures
 - **Crosswatch:**
   - Success: showed phone cameras can detect zebra crossings.
   - Failure: struggled with faded paint, shadows, or blocked views.
@@ -64,7 +64,8 @@ Researchers use different sensors in assistive systems:
   - Success: vehicles classified accurately in test videos.
   - Failure: on phones, slower performance; monocular cameras cannot easily measure exact distance → “false safe” warnings.
 
-## 5. Challenges- **Real-time speed:** Must process images fast enough for a moving pedestrian.  
+## 5. Challenges- 
+- **Real-time speed:** Must process images fast enough for a moving pedestrian.  
 - **Motion blur & alignment:** Handheld phones shake, reducing accuracy.  
 - **Lighting & environment:** Shadows, night, or bright glare cause failures.  
 - **Traffic flow complexity:** Predicting safe gaps with one camera is hard.  
