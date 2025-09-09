@@ -41,6 +41,10 @@ Researchers use different sensors in assistive systems:
   - Edge Detection + Hough Transform: finds parallel white stripes.
   - Crosswatch: real-time detection with audio cues.
 
+<img width="600" height="305" alt="Picture1" src="https://github.com/user-attachments/assets/0297ac49-e7a0-45c9-8786-aea65080af0e" />
+<img width="400" height="205" alt="Picture2" src="https://github.com/user-attachments/assets/49f89808-4bc0-450d-be13-473d6ac825bb" />
+*Figure adapted from Ivanchenko et al. (2008).*
+
 - **Traffic Light Recognition:**
   - TL-Recognizer: fixed camera exposure + template matching + color segmentation.
   - Newer work: CNNs (e.g., YOLO, MobileNet) → more robust.
@@ -55,9 +59,6 @@ Researchers use different sensors in assistive systems:
 - **Crosswatch:**
   - Success: showed phone cameras can detect zebra crossings.
   - Failure: struggled with faded paint, shadows, or blocked views.
-
-<img width="400" height="205" alt="Picture2" src="https://github.com/user-attachments/assets/49f89808-4bc0-450d-be13-473d6ac825bb" />
-<img width="400" height="205" alt="Picture1" src="https://github.com/user-attachments/assets/0297ac49-e7a0-45c9-8786-aea65080af0e" />
 
 - **TL-Recognizer:**
   - Success: accurate in both day and night.
